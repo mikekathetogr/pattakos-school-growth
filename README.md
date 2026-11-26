@@ -1,2 +1,7 @@
-# pattakos-school-growth
-Pattakos school and cultural association growth landing page — public preview and portable HTML.
+# Γιώργος Παττακός — Προσχέδιο σελίδας
+
+[Άνοιξε τη δημόσια προεπισκόπηση](https://pattakos-school-growth-draft-1126.mikeflou16.chatgpt.site/).
+
+Για αντίγραφο, άνοιξε το αρχείο index.html στο GitHub και επίλεξε **Download raw file**. Μπορείς να ανοίξεις το αρχείο απευθείας ή να το ανεβάσεις ως index.html σε οποιαδήποτε στατική φιλοξενία. Οι φωτογραφίες, τα λογότυπα και η μορφοποίηση είναι ενσωματωμένα.
+
+Η φόρμα είναι επίδειξη. Οι τιμές και οι εμπορικοί όροι είναι προτεινόμενοι.
